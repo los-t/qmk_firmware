@@ -18,6 +18,7 @@
     "debounce": 5,
     "features": {
         "combo": true
+        "caps_word": true
     },
     "split": {
         "serial": {
