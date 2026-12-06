@@ -127,12 +127,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* BTM { . . . . . .   . . . . * . } */ KC_SLSH,
     /* BTM { . . . . . .   . . . . . * } */ LALT_T(KC_QUOTE),
 
-    /* TMB {       * . .   . . .       } */ KC_LGUI,
+    /* TMB {       * . .   . . .       } */ LT(LYR_SYMBOLS, KC_LGUI),
     /* TMB {       . * .   . . .       } */ LT(LYR_NAVIGATION, KC_DEL),
     /* TMB {       . . *   . . .       } */ LT(LYR_NUMBERS, KC_BSPC),
     /* TMB {       . . .   * . .       } */ LT(LYR_SYMBOLS, KC_SPC),
     /* TMB {       . . .   . * .       } */ LT(LYR_NAVIGATION, KC_TAB),
-    /* TMB {       . . .   . . *       } */ KC_RGUI
+    /* TMB {       . . .   . . *       } */ LT(LYR_NUMBERS, KC_RGUI)
   ),
   [LYR_COLEMAK] = LAYOUT(
     /* TOP {   * . . . .   . . . . .   } */ KC_Q,
@@ -170,12 +170,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* BTM { . . . . . .   . . . . * . } */ KC_SLSH,
     /* BTM { . . . . . .   . . . . . * } */ LALT_T(KC_QUOTE),
 
-    /* TMB {       * . .   . . .       } */ KC_LGUI,
+    /* TMB {       * . .   . . .       } */ LT(LYR_SYMBOLS, KC_LGUI),
     /* TMB {       . * .   . . .       } */ LT(LYR_NAVIGATION, KC_DEL),
     /* TMB {       . . *   . . .       } */ LT(LYR_NUMBERS, KC_BSPC),
     /* TMB {       . . .   * . .       } */ LT(LYR_SYMBOLS, KC_SPC),
     /* TMB {       . . .   . * .       } */ LT(LYR_NAVIGATION, KC_TAB),
-    /* TMB {       . . .   . . *       } */ KC_RGUI
+    /* TMB {       . . .   . . *       } */ LT(LYR_NUMBERS, KC_RGUI)
   ),
   [LYR_SYMBOLS] = LAYOUT(
     /* TOP {   * . . . .   . . . . .   } */ KC_DOLLAR,
@@ -221,22 +221,22 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* TMB {       . . .   . . *       } */ KC_TRNS
   ),
   [LYR_NUMBERS] = LAYOUT(
-    /* TOP {   * . . . .   . . . . .   } */ KC_NO,
-    /* TOP {   . * . . .   . . . . .   } */ KC_NO,
-    /* TOP {   . . * . .   . . . . .   } */ KC_NO,
-    /* TOP {   . . . * .   . . . . .   } */ KC_NO,
-    /* TOP {   . . . . *   . . . . .   } */ KC_NO,
+    /* TOP {   * . . . .   . . . . .   } */ KC_F1,
+    /* TOP {   . * . . .   . . . . .   } */ KC_F2,
+    /* TOP {   . . * . .   . . . . .   } */ KC_F3,
+    /* TOP {   . . . * .   . . . . .   } */ KC_F4,
+    /* TOP {   . . . . *   . . . . .   } */ KC_F5,
     /* TOP {   . . . . .   * . . . .   } */ KC_NO,
     /* TOP {   . . . . .   . * . . .   } */ KC_1,
     /* TOP {   . . . . .   . . * . .   } */ KC_2,
     /* TOP {   . . . . .   . . . * .   } */ KC_3,
     /* TOP {   . . . . .   . . . . *   } */ KC_NO,
 
-    /* MID {   * . . . .   . . . . .   } */ KC_NO,
-    /* MID {   . * . . .   . . . . .   } */ KC_NO,
-    /* MID {   . . * . .   . . . . .   } */ KC_NO,
-    /* MID {   . . . * .   . . . . .   } */ KC_NO,
-    /* MID {   . . . . *   . . . . .   } */ KC_NO,
+    /* MID {   * . . . .   . . . . .   } */ KC_F6,
+    /* MID {   . * . . .   . . . . .   } */ KC_F7,
+    /* MID {   . . * . .   . . . . .   } */ KC_F8,
+    /* MID {   . . . * .   . . . . .   } */ KC_F9,
+    /* MID {   . . . . *   . . . . .   } */ KC_F10,
     /* MID {   . . . . .   * . . . .   } */ KC_DOT,
     /* MID {   . . . . .   . * . . .   } */ KC_4,
     /* MID {   . . . . .   . . * . .   } */ KC_5,
@@ -246,8 +246,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* BTM { * . . . . .   . . . . . . } */ KC_NO,
     /* BTM { . * . . . .   . . . . . . } */ KC_NO,
     /* BTM { . . * . . .   . . . . . . } */ KC_NO,
-    /* BTM { . . . * . .   . . . . . . } */ KC_NO,
-    /* BTM { . . . . * .   . . . . . . } */ KC_NO,
+    /* BTM { . . . * . .   . . . . . . } */ KC_F11,
+    /* BTM { . . . . * .   . . . . . . } */ KC_F12,
     /* BTM { . . . . . *   . . . . . . } */ KC_NO,
     /* BTM { . . . . . .   * . . . . . } */ KC_NO,
     /* BTM { . . . . . .   . * . . . . } */ KC_7,
