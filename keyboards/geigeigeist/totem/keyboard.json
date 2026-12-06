@@ -17,7 +17,7 @@
     "diode_direction": "COL2ROW",
     "debounce": 5,
     "features": {
-        "swap_hands": true
+        "combo": true
     },
     "split": {
         "serial": {
