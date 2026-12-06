@@ -48,6 +48,7 @@ enum custom_keycodes {
   MYKC_WIN_DESK_RIGHT,
   MYKC_LANG_EN, //LALT_SHIFT_0,
   MYKC_LANG_RU, //LALT_SHIFT_1,
+  MYKC_WIN_LOCK_MACHINE,
   // TODO: MYKC_ALT_TAB,
 };
 
@@ -72,6 +73,10 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
 
       case MYKC_LANG_RU:
         SEND_STRING(SS_DOWN(X_LALT) SS_DOWN(X_LSFT) SS_TAP(X_1) SS_UP(X_LSFT) SS_UP(X_LALT));
+        break;
+
+      case MYKC_WIN_LOCK_MACHINE:
+        SEND_STRING(SS_DOWN(X_LGUI) SS_TAP(X_L) SS_UP(X_LGUI));
         break;
     }
 
@@ -149,12 +154,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* BTM { * . . . . .   . . . . . . } */ LALT_T(KC_GRAVE),
     /* BTM { . * . . . .   . . . . . . } */ KC_Z,
     /* BTM { . . * . . .   . . . . . . } */ KC_X,
-    /* BTM { . . . * . .   . . . . . . } */ LGUI_T(KC_C),
+    /* BTM { . . . * . .   . . . . . . } */ KC_C,
     /* BTM { . . . . * .   . . . . . . } */ KC_D,
     /* BTM { . . . . . *   . . . . . . } */ KC_V,
     /* BTM { . . . . . .   * . . . . . } */ KC_K,
     /* BTM { . . . . . .   . * . . . . } */ KC_H,
-    /* BTM { . . . . . .   . . * . . . } */ LGUI_T(KC_COMM),
+    /* BTM { . . . . . .   . . * . . . } */ KC_COMM,
     /* BTM { . . . . . .   . . . * . . } */ KC_DOT,
     /* BTM { . . . . . .   . . . . * . } */ KC_SLSH,
     /* BTM { . . . . . .   . . . . . * } */ LALT_T(KC_QUOTE),
@@ -285,7 +290,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* BTM { . . . . . .   . * . . . . } */ KC_NO,
     /* BTM { . . . . . .   . . * . . . } */ KC_NO,
     /* BTM { . . . . . .   . . . * . . } */ KC_NO,
-    /* BTM { . . . . . .   . . . . * . } */ KC_NO,
+    /* BTM { . . . . . .   . . . . * . } */ MYKC_WIN_LOCK_MACHINE,
     /* BTM { . . . . . .   . . . . . * } */ KC_LGUI,
 
     /* TMB {       * . .   . . .       } */ KC_TRNS,
