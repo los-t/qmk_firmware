@@ -7,17 +7,6 @@
 /* BTM { . . . . . .   . . . . . . } */
 /* TMB {       . . .   . . .       } */
 
-// TODO (outdated, from Aurora Sweep.Mine, this is a dumb port for now):
-// + home row mods: Shift Alt Gui Ctrl
-// + layers to thumbs
-// + I also need symbols more often than navigation...
-// + Colemak toggle
-// + move esc/enter/tab to better positions (where? combos?)
-// + CAPSWORD
-// - cut/copy/paste keys to util layer
-// + I do need ctrl-enter shortcut somewhere (for now compensated with mods on util layer)
-// - alt space is no good, when alt is on home row (silently makes vim unusable,
-//   because it switches layouts)
 
 /* Defines names for use in layer keycodes and the keymap */
 enum layer_names {
