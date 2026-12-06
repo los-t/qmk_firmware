@@ -114,25 +114,25 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* MID {   . . . . .   . . . * .   } */ KC_L,
     /* MID {   . . . . .   . . . . *   } */ RCTL_T(KC_SCLN),
 
-    /* BTM { * . . . . .   . . . . . . } */ KC_NO,
+    /* BTM { * . . . . .   . . . . . . } */ LALT_T(KC_GRAVE),
     /* BTM { . * . . . .   . . . . . . } */ KC_Z,
-    /* BTM { . . * . . .   . . . . . . } */ LALT_T(KC_X),
-    /* BTM { . . . * . .   . . . . . . } */ LGUI_T(KC_C),
+    /* BTM { . . * . . .   . . . . . . } */ KC_X,
+    /* BTM { . . . * . .   . . . . . . } */ KC_C,
     /* BTM { . . . . * .   . . . . . . } */ KC_V,
     /* BTM { . . . . . *   . . . . . . } */ KC_B,
     /* BTM { . . . . . .   * . . . . . } */ KC_N,
     /* BTM { . . . . . .   . * . . . . } */ KC_M,
-    /* BTM { . . . . . .   . . * . . . } */ LGUI_T(KC_COMM),
-    /* BTM { . . . . . .   . . . * . . } */ LALT_T(KC_DOT),
+    /* BTM { . . . . . .   . . * . . . } */ KC_COMM,
+    /* BTM { . . . . . .   . . . * . . } */ KC_DOT,
     /* BTM { . . . . . .   . . . . * . } */ KC_SLSH,
-    /* BTM { . . . . . .   . . . . . * } */ KC_NO,
+    /* BTM { . . . . . .   . . . . . * } */ LALT_T(KC_QUOTE),
 
-    /* TMB {       * . .   . . .       } */ KC_NO,
+    /* TMB {       * . .   . . .       } */ KC_LGUI,
     /* TMB {       . * .   . . .       } */ LT(LYR_NAVIGATION, KC_DEL),
     /* TMB {       . . *   . . .       } */ LT(LYR_NUMBERS, KC_BSPC),
     /* TMB {       . . .   * . .       } */ LT(LYR_SYMBOLS, KC_SPC),
     /* TMB {       . . .   . * .       } */ LT(LYR_NAVIGATION, KC_TAB),
-    /* TMB {       . . .   . . *       } */ KC_NO
+    /* TMB {       . . .   . . *       } */ KC_RGUI
   ),
   [LYR_COLEMAK] = LAYOUT(
     /* TOP {   * . . . .   . . . . .   } */ KC_Q,
@@ -157,25 +157,25 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* MID {   . . . . .   . . . * .   } */ KC_I,
     /* MID {   . . . . .   . . . . *   } */ RCTL_T(KC_O),
 
-    /* BTM { * . . . . .   . . . . . . } */ KC_NO,
+    /* BTM { * . . . . .   . . . . . . } */ LALT_T(KC_GRAVE),
     /* BTM { . * . . . .   . . . . . . } */ KC_Z,
-    /* BTM { . . * . . .   . . . . . . } */ LALT_T(KC_X),
+    /* BTM { . . * . . .   . . . . . . } */ KC_X,
     /* BTM { . . . * . .   . . . . . . } */ LGUI_T(KC_C),
     /* BTM { . . . . * .   . . . . . . } */ KC_D,
     /* BTM { . . . . . *   . . . . . . } */ KC_V,
     /* BTM { . . . . . .   * . . . . . } */ KC_K,
     /* BTM { . . . . . .   . * . . . . } */ KC_H,
     /* BTM { . . . . . .   . . * . . . } */ LGUI_T(KC_COMM),
-    /* BTM { . . . . . .   . . . * . . } */ LALT_T(KC_DOT),
+    /* BTM { . . . . . .   . . . * . . } */ KC_DOT,
     /* BTM { . . . . . .   . . . . * . } */ KC_SLSH,
-    /* BTM { . . . . . .   . . . . . * } */ KC_NO,
+    /* BTM { . . . . . .   . . . . . * } */ LALT_T(KC_QUOTE),
 
-    /* TMB {       * . .   . . .       } */ KC_NO,
+    /* TMB {       * . .   . . .       } */ KC_LGUI,
     /* TMB {       . * .   . . .       } */ LT(LYR_NAVIGATION, KC_DEL),
     /* TMB {       . . *   . . .       } */ LT(LYR_NUMBERS, KC_BSPC),
     /* TMB {       . . .   * . .       } */ LT(LYR_SYMBOLS, KC_SPC),
     /* TMB {       . . .   . * .       } */ LT(LYR_NAVIGATION, KC_TAB),
-    /* TMB {       . . .   . . *       } */ KC_NO
+    /* TMB {       . . .   . . *       } */ KC_RGUI
   ),
   [LYR_SYMBOLS] = LAYOUT(
     /* TOP {   * . . . .   . . . . .   } */ KC_DOLLAR,
@@ -213,12 +213,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* BTM { . . . . . .   . . . . * . } */ KC_COLN,
     /* BTM { . . . . . .   . . . . . * } */ KC_NO,
 
-    /* TMB {       * . .   . . .       } */ KC_NO,
+    /* TMB {       * . .   . . .       } */ KC_TRNS,
     /* TMB {       . * .   . . .       } */ KC_TRNS,
     /* TMB {       . . *   . . .       } */ KC_TRNS,
     /* TMB {       . . .   * . .       } */ KC_TRNS,
     /* TMB {       . . .   . * .       } */ KC_TRNS,
-    /* TMB {       . . .   . . *       } */ KC_NO
+    /* TMB {       . . .   . . *       } */ KC_TRNS
   ),
   [LYR_NUMBERS] = LAYOUT(
     /* TOP {   * . . . .   . . . . .   } */ KC_NO,
@@ -286,18 +286,18 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* MID {   . . . . .   . . . * .   } */ LALT_T(KC_RGHT),
     /* MID {   . . . . .   . . . . *   } */ RCTL_T(KC_NO),
 
-    /* BTM { * . . . . .   . . . . . . } */ KC_NO,
+    /* BTM { * . . . . .   . . . . . . } */ KC_LGUI,
     /* BTM { . * . . . .   . . . . . . } */ MYKC_LANG_RU,
     /* BTM { . . * . . .   . . . . . . } */ KC_NO,
-    /* BTM { . . . * . .   . . . . . . } */ KC_LGUI,
+    /* BTM { . . . * . .   . . . . . . } */ KC_NO,
     /* BTM { . . . . * .   . . . . . . } */ KC_NO,
     /* BTM { . . . . . *   . . . . . . } */ KC_NO,
     /* BTM { . . . . . .   * . . . . . } */ KC_NO,
     /* BTM { . . . . . .   . * . . . . } */ KC_NO,
-    /* BTM { . . . . . .   . . * . . . } */ KC_LGUI,
+    /* BTM { . . . . . .   . . * . . . } */ KC_NO,
     /* BTM { . . . . . .   . . . * . . } */ KC_NO,
     /* BTM { . . . . . .   . . . . * . } */ KC_NO,
-    /* BTM { . . . . . .   . . . . . * } */ KC_NO,
+    /* BTM { . . . . . .   . . . . . * } */ KC_LGUI,
 
     /* TMB {       * . .   . . .       } */ KC_TRNS,
     /* TMB {       . * .   . . .       } */ KC_TRNS,
