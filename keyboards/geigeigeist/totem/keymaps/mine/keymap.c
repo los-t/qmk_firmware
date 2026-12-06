@@ -276,9 +276,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* TOP {   . . . . .   . . . . *   } */ KC_NO,
 
     /* MID {   * . . . .   . . . . .   } */ MYKC_LANG_EN,
-    /* MID {   . * . . .   . . . . .   } */ KC_NO,
-    /* MID {   . . * . .   . . . . .   } */ KC_NO,
-    /* MID {   . . . * .   . . . . .   } */ KC_NO,
+    /* MID {   . * . . .   . . . . .   } */ LSFT(KC_DEL), // cut
+    /* MID {   . . * . .   . . . . .   } */ LCTL(KC_INS), // copy
+    /* MID {   . . . * .   . . . . .   } */ LSFT(KC_INS), // paste
     /* MID {   . . . . *   . . . . .   } */ KC_NO,
     /* MID {   . . . . .   * . . . .   } */ KC_LEFT,
     /* MID {   . . . . .   . * . . .   } */ RSFT_T(KC_DOWN),
