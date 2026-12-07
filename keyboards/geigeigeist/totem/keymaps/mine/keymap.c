@@ -237,8 +237,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* MID {   . . . . .   . . . * .   } */ KC_6,
     /* MID {   . . . . .   . . . . *   } */ KC_0,
 
-    /* BTM { * . . . . .   . . . . . . } */ KC_NO,
-    /* BTM { . * . . . .   . . . . . . } */ KC_NO,
+    /* BTM { * . . . . .   . . . . . . } */ KC_LALT,
+    /* BTM { . * . . . .   . . . . . . } */ KC_LGUI,
     /* BTM { . . * . . .   . . . . . . } */ KC_NO,
     /* BTM { . . . * . .   . . . . . . } */ KC_F11,
     /* BTM { . . . . * .   . . . . . . } */ KC_F12,
@@ -247,8 +247,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* BTM { . . . . . .   . * . . . . } */ KC_7,
     /* BTM { . . . . . .   . . * . . . } */ KC_8,
     /* BTM { . . . . . .   . . . * . . } */ KC_9,
-    /* BTM { . . . . . .   . . . . * . } */ KC_NO,
-    /* BTM { . . . . . .   . . . . . * } */ KC_NO,
+    /* BTM { . . . . . .   . . . . * . } */ KC_RGUI,
+    /* BTM { . . . . . .   . . . . . * } */ KC_RALT,
 
     /* TMB {       * . .   . . .       } */ KC_TRNS,
     /* TMB {       . * .   . . .       } */ KC_TRNS,
